@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><title>Solicitare Noua</title></head>
+<body>
+<h1>Programare Noua</h1>
+<form th:action="@{/solicitari/nou}" th:object="${solicitareRequest}" method="post">
+
+  <label>Client:</label>
+  <select th:field="*{clientId}">
+    <option th:each="p : ${clienti}"
+            th:value="${p.id}"
+            th:text="${p.nume}">
+    </option>
+  </select>
+  <br/>
+
+  <label>Problema:</label>
+  <input type="text" th:field="*{problema}"/>
+  <br/>
+
+  <label>Loc:</label>
+  <input type="text" th:field="*{loc}"/>
+  <br/>
+
+  <button type="submit">Salveaza</button>
+</form>
+<a href="/home">Inapoi</a>
+</body>
+</html>

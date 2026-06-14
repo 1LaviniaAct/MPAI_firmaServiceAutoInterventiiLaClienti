@@ -1,0 +1,5 @@
+nu merge motorul, loc 1, transmisa, 4
+placutele de frana se aud urat, loc 2, acceptata, 1
+volan blocat, loc 3, echipa_plecata, 5
+nu porneste masina, loc 4, transmisa, 2
+turbina defecta, loc 5, transmisa, 3
